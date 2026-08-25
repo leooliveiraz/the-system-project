@@ -1,0 +1,6 @@
+info:
+  name: product-controller
+  type: folder
+
+request:
+  auth: inherit
